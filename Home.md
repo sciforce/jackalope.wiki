@@ -36,7 +36,7 @@ instance, allowing for full use of OMOP CDM tools.
 * [Classical OMOP ETL process](https://ohdsi.github.io/TheBookOfOhdsi/ExtractTransformLoad.html#step-2-create-the-code-mappings)
 
 
-## Running Jackalope
+# Running Jackalope
 Jackalope can be run in two ways:
  * As a tool which will evaluate expressions from a single CSV file and exit.
  * As a background service, responding to REST API requests.
